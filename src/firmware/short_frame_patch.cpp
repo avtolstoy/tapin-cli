@@ -59,10 +59,11 @@ struct TestedImage {
     std::string_view status;
 };
 
-constexpr std::array<TestedImage, 3> TESTED_IMAGES{{
+constexpr std::array<TestedImage, 4> TESTED_IMAGES{{
     {"e8f78c88b560159be54ec492edd6852ee98d4920048c7d7b67ca458e5759ea24", "SP 35mm f/1.8 VC, 0400: works on the EOS 3 and the EOS 30V"},
     {"ff46a40b6ee363b4cb983340a2c61652c81e49a4ca35d74756e7af82d484e096", "SP 45mm f/1.8 VC, 0400: works on the EOS 3 and the EOS 30V"},
     {"602c94fa17a88e3d8fc1795099d7b1d539464241430e2173fc4af68cd8beb954", "SP 85mm f/1.8 VC, 0500: works on the EOS 3 and the EOS 30V"},
+    {"6afc19e95a8732e3741c1036dd7207be1163c172739487e6b9bf031e7be79a39", "SP 35mm f/1.4 Di USD, 0200: works on the EOS 3"},
 }};
 
 bool isMn10300(std::span<const uint8_t> payload) {

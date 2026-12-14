@@ -201,6 +201,7 @@ TEST_CASE("a model name is written the way Tamron does") {
 
 TEST_CASE("the known stock images are marked as tested") {
     EXPECT(testedStatus("ff46a40b6ee363b4cb983340a2c61652c81e49a4ca35d74756e7af82d484e096").has_value());
+    EXPECT(testedStatus("6afc19e95a8732e3741c1036dd7207be1163c172739487e6b9bf031e7be79a39").has_value());
     EXPECT_FALSE(testedStatus("0000").has_value());
 }
 
@@ -215,10 +216,11 @@ TEST_CASE("real images patch to the expected hashes") {
         std::string_view name;
         std::string_view patchedSha256;
     };
-    constexpr std::array<Expected, 3> EXPECTED{{
+    constexpr std::array<Expected, 4> EXPECTED{{
         {"F012E0_0400", "7a355e2e213ec59b9d15bc53f7913b0aca6408408478ba844461bf7865e66b7e"},
         {"F013E0_0400", "a9ee5fe339819d7076ec2c08dafe16fa07b8d912445cb1a882a48228bcf453ba"},
         {"F016E0_0500", "8fc699853db6e8171f813bc061036ac4415b684d96a2ed651592e393e1d7a039"},
+        {"F045E0_0200", "b0208fdf0f7b4be05a468075d6b282cfcf3d655d50269e5a790352d63ca80e5c"},
     }};
     for (const Expected& expected : EXPECTED) {
         EXPECT_VALUE(bytes, io::readWholeFile((std::filesystem::path{directory} / std::format("{}.dec", expected.name)).string()));

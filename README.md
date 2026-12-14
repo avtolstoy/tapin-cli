@@ -13,6 +13,7 @@ These Tamron lenses with a Canon EF mount can take the fix:
 | SP 35mm F/1.8 Di VC USD | F012 | ✅ Tested (EOS 3, EOS 30V) |
 | SP 45mm F/1.8 Di VC USD | F013 | ✅ Tested (EOS 3, EOS 30V) |
 | SP 85mm F/1.8 Di VC USD | F016 | ✅ Tested (EOS 3, EOS 30V) |
+| SP 35mm F/1.4 Di USD | F045 | ✅ Tested (EOS 3) ([#1](https://github.com/avtolstoy/tapin-cli/issues/1)) |
 | SP 150-600mm F/5-6.3 Di VC USD G2 | A022 | Needs `--experimental` |
 | SP 70-200mm F/2.8 Di VC USD G2 | A025 | Needs `--experimental` |
 | SP 24-70mm F/2.8 Di VC USD G2 | A032 | Needs `--experimental` |
@@ -23,7 +24,6 @@ These Tamron lenses with a Canon EF mount can take the fix:
 | 35-150mm F/2.8-4 Di VC OSD | A043 | Needs `--experimental` |
 | 10-24mm F/3.5-4.5 Di II VC HLD | B023 | Needs `--experimental` |
 | 18-400mm F/3.5-6.3 Di II VC HLD | B028 | Needs `--experimental` |
-| SP 35mm F/1.4 Di USD | F045 | Needs `--experimental` |
 
 `fix --experimental` patches the current Tamron image of the other lenses, but nobody has flashed those on a real lens. A newer Tamron image of the tested lenses also needs `--experimental`. `fix` refuses an image without exactly 4 checks; F017 (SP 90mm F/2.8 Di MACRO 1:1 VC USD) has no check, so there is nothing to patch.
 
@@ -206,6 +206,7 @@ Errors go to stderr.
 | SP 35mm F/1.8 Di VC USD | F012 | 0400 | `e8f78c88...` | works | works |
 | SP 45mm F/1.8 Di VC USD | F013 | 0400 | `ff46a40b...` | works | works |
 | SP 85mm F/1.8 Di VC USD | F016 | 0500 | `602c94fa...` | works | works |
+| SP 35mm F/1.4 Di USD | F045 | 0200 | `6afc19e9...` | works ([@Brandon1ok](https://github.com/Brandon1ok), [#1](https://github.com/avtolstoy/tapin-cli/issues/1)) | not tested |
 
 Not tested at all:
 
@@ -252,6 +253,7 @@ So every id up to `0x82` gets the 8 byte path that already exists in the firmwar
 | F012 | `7a355e2e213ec59b9d15bc53f7913b0aca6408408478ba844461bf7865e66b7e` |
 | F013 | `a9ee5fe339819d7076ec2c08dafe16fa07b8d912445cb1a882a48228bcf453ba` |
 | F016 | `8fc699853db6e8171f813bc061036ac4415b684d96a2ed651592e393e1d7a039` |
+| F045 | `b0208fdf0f7b4be05a468075d6b282cfcf3d655d50269e5a790352d63ca80e5c` |
 
 ### Limits
 
